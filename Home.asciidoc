@@ -2,4 +2,4 @@ Welcome to the bash reference manual----- wiki!
 
 由于个人英文水平和shell水平有限，如果翻译效果不理想，还请大家见谅。
 
-英文版本见：http://www.gnu.org/software/bash/manual/html_node/Variable-Index.html
+英文版本见：http://www.gnu.org/software/bash/manual/html_node/Indexes.html#Indexes
