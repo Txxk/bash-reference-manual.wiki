@@ -21,14 +21,16 @@ exit status
 field
 
     
+
 filename
 
     文件名
 
 job
 
-    
+    包含管道命令和能启用多个进程的进程组。
+
 job control
 
-    
+    用户可以重启或者停止进程。
     
